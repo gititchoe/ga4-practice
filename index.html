@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>GA4 & GTM 실습용 테스트 페이지</title>
+  <!-- ▼ 여기에 나중에 GTM <head> 코드를 붙여넣습니다 ▼ -->
+  
+  <!-- ▲ 여기까지 ▲ -->
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+    .btn { padding: 12px 20px; font-size: 16px; cursor: pointer; margin: 10px 5px; border: none; border-radius: 6px; background: #1a73e8; color: white; }
+    .box { height: 800px; background: #f1f3f4; margin-top: 30px; padding: 20px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <!-- ▼ 여기에 나중에 GTM <body> 코드를 붙여넣습니다 ▼ -->
+  
+  <!-- ▲ 여기까지 ▲ -->
+
+  <h1>GA4 & GTM 실습 샌드박스</h1>
+  <p>이 페이지는 태그 관리자 이벤트 및 애널리틱스 데이터 수집 테스트용입니다.</p>
+
+  <!-- 1. 버튼 클릭 이벤트 실습용 -->
+  <button id="btn-purchase" class="btn">구매하기 버튼 (클릭 테스트)</button>
+  <button id="btn-signup" class="btn" style="background:#34a853;">회원가입 버튼</button>
+
+  <!-- 2. 아웃바운드(외부 링크) 클릭 실습용 -->
+  <p><a href="https://www.google.com" target="_blank">구글로 이동 (외부 링크 추적 테스트)</a></p>
+
+  <!-- 3. 스크롤 깊이(Scroll Depth) 실습용 여백 -->
+  <div class="box">
+    <h3>스크롤 테스트 영역</h3>
+    <p>아래로 스크롤을 내리면 GA4의 향상된 측정(스크롤 90%) 및 GTM 스크롤 트리거가 작동합니다.</p>
+  </div>
+</body>
+</html>
